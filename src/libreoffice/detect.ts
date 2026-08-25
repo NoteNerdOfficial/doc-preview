@@ -57,7 +57,7 @@ function globVersionedOptDirs(optDir: string): string[] {
 function readVersion(sofficePath: string): string | undefined {
   try {
     // e.g. "LibreOffice 26.2.4.2 40(Build:2)"
-    const out = execFileSync(sofficePath, ["--version"], { timeout: 10000 }).toString();
+    const out = execFileSync(sofficePath, ["--version"], { timeout: 10000, windowsHide: true }).toString();
     return out.trim().split("\n")[0];
   } catch {
     return undefined;

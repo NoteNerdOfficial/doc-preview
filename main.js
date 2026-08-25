@@ -1076,7 +1076,7 @@ function globVersionedOptDirs(optDir) {
 }
 function readVersion(sofficePath) {
   try {
-    const out = (0, import_child_process.execFileSync)(sofficePath, ["--version"], { timeout: 1e4 }).toString();
+    const out = (0, import_child_process.execFileSync)(sofficePath, ["--version"], { timeout: 1e4, windowsHide: true }).toString();
     return out.trim().split("\n")[0];
   } catch (e) {
     return void 0;
