@@ -1,5 +1,11 @@
 # Doc Preview
 
+<p align="center">
+  <a href="https://github.com/NoteNerdOfficial/doc-preview/commits/main"><img src="https://img.shields.io/github/last-commit/NoteNerdOfficial/doc-preview?style=flat-square" alt="last commit"></a>
+  <a href="https://github.com/NoteNerdOfficial/doc-preview/releases/latest"><img src="https://img.shields.io/github/v/release/NoteNerdOfficial/doc-preview?style=flat-square&label=release" alt="release"></a>
+  <a href="https://obsidian.md/plugins?id=doc-preview"><img src="https://img.shields.io/badge/dynamic/json?style=flat-square&logo=obsidian&color=7C3AED&label=downloads&query=%24%5B%22doc-preview%22%5D.downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2Fobsidianmd%2Fobsidian-releases%2Fmaster%2Fcommunity-plugin-stats.json" alt="Obsidian downloads"></a>
+</p>
+
 Preview PowerPoint, Word, and Excel files inside Obsidian — no need to open the real app.
 
 Renders locally via a headless [LibreOffice](https://www.libreoffice.org/) install (no window ever opens), through a custom in-app viewer rather than the browser's generic embedded PDF plugin. The preview **auto-refreshes** whenever the file changes on disk — including edits made by an external tool or an AI agent (e.g. Claude Code CLI editing the file directly) — and jumps to whichever slide/page actually changed.
