@@ -1,5 +1,7 @@
 # Doc Preview
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/notenerd)
+
 <p align="center">
   <a href="https://github.com/NoteNerdOfficial/doc-preview/commits/main"><img src="https://img.shields.io/github/last-commit/NoteNerdOfficial/doc-preview?style=flat-square" alt="last commit"></a>
   <a href="https://github.com/NoteNerdOfficial/doc-preview/releases/latest"><img src="https://img.shields.io/github/v/release/NoteNerdOfficial/doc-preview?style=flat-square&label=release" alt="release"></a>
@@ -60,3 +62,7 @@ Renders locally via a headless [LibreOffice](https://www.libreoffice.org/) insta
 ## License
 
 MIT
+
+## Support
+
+Doc Preview is free and built by one person. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/notenerd). It helps keep the plugin maintained.

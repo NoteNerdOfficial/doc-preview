@@ -1340,6 +1340,11 @@ var DocPreviewSettingTab = class extends import_obsidian.PluginSettingTab {
         name: "Install LibreOffice",
         desc: "Downloads the official build from documentfoundation.org and installs it into the folder above. Large download (several hundred MB) \u2014 this can take a few minutes.",
         render: (setting) => this.renderInstallButton(setting)
+      },
+      {
+        type: "group",
+        heading: "Support",
+        items: [{ name: "Buy me a coffee", desc: "Doc Preview is free and built by one person. If it saves you time, a coffee helps keep it going.", render: renderCoffee }]
       }
     ];
   }
@@ -1353,6 +1358,8 @@ var DocPreviewSettingTab = class extends import_obsidian.PluginSettingTab {
     this.renderStatus(new import_obsidian.Setting(containerEl));
     this.renderInstallLocation(new import_obsidian.Setting(containerEl));
     this.renderInstallButton(new import_obsidian.Setting(containerEl));
+    new import_obsidian.Setting(containerEl).setName("Support").setHeading();
+    renderCoffee(new import_obsidian.Setting(containerEl));
   }
   /** Re-renders whichever of getSettingDefinitions/display is actually
    *  active. `update` only exists on 1.13.0+; calling the wrong one risks
@@ -1452,6 +1459,13 @@ You can also download LibreOffice yourself from libreoffice.org and install it n
     }
   }
 };
+function renderCoffee(setting) {
+  setting.setName("Buy me a coffee").setDesc("Doc Preview is free and built by one person. If it saves you time, a coffee helps keep it going.").addButton(
+    (btn) => btn.setButtonText("Buy me a coffee").onClick(() => {
+      window.open("https://buymeacoffee.com/notenerd", "_blank");
+    })
+  );
+}
 
 // src/types.ts
 var DEFAULT_SETTINGS = {

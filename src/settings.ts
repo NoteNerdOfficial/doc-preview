@@ -83,6 +83,11 @@ export class DocPreviewSettingTab extends PluginSettingTab {
           "Large download (several hundred MB) — this can take a few minutes.",
         render: (setting) => this.renderInstallButton(setting),
       },
+      {
+        type: "group",
+        heading: "Support",
+        items: [{ name: "Buy me a coffee", desc: "Doc Preview is free and built by one person. If it saves you time, a coffee helps keep it going.", render: renderCoffee }],
+      },
     ];
   }
 
@@ -97,6 +102,10 @@ export class DocPreviewSettingTab extends PluginSettingTab {
     this.renderStatus(new Setting(containerEl));
     this.renderInstallLocation(new Setting(containerEl));
     this.renderInstallButton(new Setting(containerEl));
+
+
+    new Setting(containerEl).setName("Support").setHeading();
+    renderCoffee(new Setting(containerEl));
   }
 
   /** Re-renders whichever of getSettingDefinitions/display is actually
@@ -228,4 +237,16 @@ export class DocPreviewSettingTab extends PluginSettingTab {
       btn.setDisabled(false);
     }
   }
+}
+
+/** Support row: shared by display() and getSettingDefinitions(). */
+function renderCoffee(setting: Setting): void {
+  setting
+    .setName("Buy me a coffee")
+    .setDesc("Doc Preview is free and built by one person. If it saves you time, a coffee helps keep it going.")
+    .addButton((btn) =>
+      btn.setButtonText("Buy me a coffee").onClick(() => {
+        window.open("https://buymeacoffee.com/notenerd", "_blank");
+      })
+    );
 }
